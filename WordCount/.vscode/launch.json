@@ -1,0 +1,40 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:WordCount}",
+      "name": "Debug WordCount",
+      "program": "${workspaceFolder:WordCount}/.build/debug/WordCount",
+      "preLaunchTask": "swift: Build Debug WordCount"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:WordCount}",
+      "name": "Release WordCount",
+      "program": "${workspaceFolder:WordCount}/.build/release/WordCount",
+      "preLaunchTask": "swift: Build Release WordCount"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:WordCount}",
+      "name": "Debug WordCountSolution",
+      "program": "${workspaceFolder:WordCount}/.build/debug/WordCountSolution",
+      "preLaunchTask": "swift: Build Debug WordCountSolution"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:WordCount}",
+      "name": "Release WordCountSolution",
+      "program": "${workspaceFolder:WordCount}/.build/release/WordCountSolution",
+      "preLaunchTask": "swift: Build Release WordCountSolution"
+    }
+  ]
+}
